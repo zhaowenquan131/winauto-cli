@@ -177,25 +177,3 @@ The project is optimized for AI-assisted test authoring and debugging:
 This project is licensed under the MIT License. See `LICENSE`.
 
 Third-party dependencies keep their own licenses. See `THIRD_PARTY_NOTICES.md`.
-
-## Publishing
-
-Build distributions:
-
-```powershell
-python -m pip install build twine
-python -m build
-python -m twine check dist/*
-```
-
-Test on TestPyPI first:
-
-```powershell
-python -m twine upload --repository testpypi dist/*
-```
-
-Then publish to PyPI:
-
-```powershell
-python -m twine upload dist/*
-```
