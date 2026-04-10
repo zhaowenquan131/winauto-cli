@@ -9,9 +9,28 @@ description = "A pragmatic Windows UI automation CLI built on top of pywinauto."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
+authors = [
+  { name = "wenqu" },
+]
+keywords = ["windows", "automation", "uia", "pywinauto", "testing", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: Microsoft :: Windows",
+  "Environment :: Console",
+  "Topic :: Software Development :: Testing",
+]
 dependencies = [
   "pywinauto>=0.6.8",
 ]
+
+[project.urls]
+Homepage = "https://github.com/zhaowenquan131/winauto-cli"
+Repository = "https://github.com/zhaowenquan131/winauto-cli"
+Issues = "https://github.com/zhaowenquan131/winauto-cli/issues"
 
 [project.scripts]
 winauto-cli = "winauto_cli.cli:main"
