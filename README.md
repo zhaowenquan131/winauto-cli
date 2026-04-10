@@ -4,8 +4,16 @@
 
 ## Install
 
+Install from PyPI:
+
 ```powershell
 pip install winauto-cli
+```
+
+Or, if you prefer explicit Python invocation:
+
+```powershell
+python -m pip install winauto-cli
 ```
 
 For local development:
